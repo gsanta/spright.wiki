@@ -1,4 +1,4 @@
-# How to compile the code
+# Compilation
 
 ## editor
 
