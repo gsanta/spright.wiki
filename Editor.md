@@ -36,8 +36,6 @@ It is more convenient to build with an IDE and it makes it possible to debug the
 
 # Tests
 
-# Tests
-
 We are using Catch2 for unit testing, tests are written in BDD style.
 
 ## Compile and run tests
